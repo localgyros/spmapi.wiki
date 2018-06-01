@@ -9,5 +9,5 @@ This project is heavily influenced by [The Star Wars API](https://swapi.co/), an
 
 ##### [Requirements](https://github.com/localgyros/spmapi/wiki/Requirements)
 
-##### Design
+##### [Design](https://github.com/localgyros/spmapi/wiki/Design)
 
