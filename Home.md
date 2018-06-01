@@ -7,7 +7,7 @@ This project is heavily influenced by [The Star Wars API](https://swapi.co/), an
 
 #### Table of Contents
 
-##### Requirements
+##### [Requirements](https://github.com/localgyros/spmapi/wiki/Requirements)
 
 ##### Design
 
