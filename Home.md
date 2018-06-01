@@ -1,4 +1,4 @@
-Welcome to the `Space Mission API` wiki!
+Welcome to the *Space Missions API* wiki!
 
 There are myriad sources of information about space missions on the web. There is not, however,
 one data source that brings all the other sources together in a single, consistent fashion. The goal of the `SPMAPI` project is to build a simple `GraphQL` backend API for any consumer of space mission data to use, free of charge.
